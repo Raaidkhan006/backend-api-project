@@ -1,0 +1,12 @@
+{
+  "name": "backend-api-project",
+  "version": "1.0.0",
+  "description": "A simple beginner-friendly REST API using Node.js and Express.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
